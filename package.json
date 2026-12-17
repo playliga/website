@@ -1,7 +1,7 @@
 {
   "name": "@liga/website",
   "displayName": "LIGA Esports Manager",
-  "description": "The world's first Esports simulator for Counter-Strike where you can play your matches in-game or simulate them, you choose!",
+  "description": "The world's first Counter-Strike esports simulator that lets you play matches in CS and automatically records the results!",
   "version": "4.1.1",
   "private": true,
   "type": "module",
